@@ -1,0 +1,308 @@
+﻿@page
+@model UniversityWebsite.Pages.ceModel
+@{
+    Layout = null;
+}
+<html>
+<head>
+    <title>PTU - Department of CE</title>
+    <link rel="icon" type="image/png" href="images/ptuicon.png">
+    <style>
+        body {
+            background-image: url('images/background.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: flex-end;
+            background-color: #4DB6AC;
+            padding: 10px;
+        }
+
+            .navbar a {
+                color: black;
+                text-decoration: none;
+                margin: 0 15px;
+                font-size: 18px;
+            }
+
+                .navbar a:hover {
+                    text-decoration: underline;
+                }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+            .header img {
+                width: 100px;
+                height: 125px;
+                margin-right: 20px;
+            }
+
+            .header h1 {
+                color: #4DB6AC;
+                font-size: 45px;
+                margin: 0;
+            }
+
+        p {
+            font-size: 160%;
+            margin-top: -20px;
+        }
+
+
+        .section {
+            width: 70%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background-color: #e0f7f5;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+            .section h2 {
+                color: #4DB6AC;
+                margin-top: 10px;
+                margin-bottom: 25px;
+                font-size: 24px;
+                display: inline-block;
+                padding-bottom: 5px;
+            }
+
+        .about-hod {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+        }
+
+        .about {
+            flex: 2;
+            padding-right: 20px;
+            text-align: justify;
+        }
+
+        .hod {
+            flex: 1;
+            text-align: center;
+            color: #4DB6AC;
+        }
+
+            .hod img {
+                width: 150px;
+                height: 180px;
+                border-radius: 10px;
+                margin-top: 25px;
+                margin-bottom: 24px;
+            }
+
+        .faculty-list ul,
+        .programmes ul,
+        .facilities ul,
+        .quick-links ul {
+            margin-top: -20px;
+            padding-left: 20px;
+        }
+
+        .faculty-columns {
+            display: flex;
+            gap: 40px;
+        }
+
+            .faculty-columns ul {
+                list-style-type: disc;
+                padding-left: 20px;
+                margin-top: -20px;
+                flex: 1;
+            }
+
+        .section li {
+            font-size: 20px;
+            line-height: 1.5;
+            color: black;
+            text-align: justify;
+        }
+
+        footer {
+            background-color: #4DB6AC;
+            padding: 5px 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .contact-info {
+            font-size: 12px;
+            line-height: 1.3;
+            color: black;
+            text-align: left;
+        }
+
+            .contact-info p {
+                margin: 0;
+                padding: 0;
+            }
+
+        .social-media {
+            display: flex;
+            gap: 10px;
+        }
+
+            .social-media a {
+                width: 30px;
+                height: 30px;
+                background-color: #333;
+                color: white;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-decoration: none;
+                font-size: 15px;
+            }
+
+                .social-media a:hover {
+                    background-color: #F2C94C;
+                }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <a asp-page="/Index">Home</a>
+        <a asp-page="/About">About</a>
+        <a asp-page="/Dept">Departments</a>
+        <a asp-page="/Admissions">Admissions</a>
+        <a asp-page="/Contact">Contact</a>
+    </div>
+
+    <div class="header">
+        <img src="images/ptuicon.png" alt="PTU Logo">
+        <h1><b>P</b>uducherry <b>T</b>echnological <b>U</b>niversity</h1>
+    </div>
+
+    <div class="section about-hod">
+        <div class="about">
+            <h2>About the Department</h2>
+            <p style="font-size:130%;">
+                The Department of Civil Engineering was established during the inception of the college. 
+                Apart from offering B.Tech in Civil Engineering, two M.Tech programmes in Structural Engineering and Environmental Engineering specialization and PhD programme in Civil Engineering are offered.
+                The major strength of this department is its faculty. 
+                Highly qualified, experienced and committed faculty members significantly contribute to the growth of the college in general and this department in particular.
+            </p>
+        </div>
+
+        <div class="hod">
+            <img src="images/cehod.png" alt="HOD Photo">
+            <p style="font-size:130%; color: black;"><b>Dr. G. RAMAKRISHNA</b><br>Professor & Head</p>
+        </div>
+    </div>
+
+    <div class="section programmes">
+        <h2>Programmes Offered</h2>
+        <ul>
+            <li>B.Tech PEOs</li>
+            <li>M.Tech</li>
+        </ul>
+    </div>
+
+    <div class="section faculty-list">
+        <h2>Faculty</h2>
+        <div class="faculty-columns">
+            <ul>
+                <li> Dr.G.Gerald Moses </li>
+                <li> Dr.R.Saravanane </li>
+                <li> Dr.G.Ramakrishna </li>
+                <li> Dr.V.Murugaiyan </li>
+                <li> Dr.S.Govindaradjane </li>
+                <li> Dr.G.Vijayakumar </li>
+            </ul>
+            <ul>
+                <li> Dr.S.Palanivel </li>
+                <li> Dr.S.Eswari</li>
+                <li> Mr. V.Prabakaran</li>
+                <li> Dr.P.Revathi </li>
+                <li> Dr.A.Muthadhi </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Vision & Mission</h2>
+        <p style="font-size: 130%; margin-bottom: -10px;"><b>Vision:</b></p>
+        <ul>
+            <li>
+                To create skilled and employable engineers through teaching, training and research to serve and provide sustainable solutions to the society with professional and ethical commitment.
+            </li>
+        </ul>
+
+        <p style="font-size: 130%; margin-bottom: -10px; margin-top: 10px;"><b>Mission:</b></p>
+        <ul>
+            <li>
+                To provide a dynamic learning environment through innovative teaching methodologies and contemporary curriculum so as to prepare competitive students for successful profession
+            </li>
+
+            <li>
+                To impart technical skills through rigorous laboratory practices hands on field training so as to prepare the students to face real world situations.
+            </li>
+
+            <li>
+                To actively encourage and mentor students through academic and research activities to develop the ability to be creative and innovative, to face the challenges of rapidly changing technology and development.
+            </li>
+
+        </ul>
+
+    </div>
+
+    <div class="section quick-links">
+        <h2>Curriculum</h2>
+        <ul>
+            <li><a href="https://cms.ptuniv.edu.in/file_contents/syllabus/1_BT_CE_2021.pdf" target="_blank">B.Tech</a></li>
+            <li><a href="https://cms.ptuniv.edu.in/file_contents/syllabus/9_MT_CE_EE_2021.pdf" target="_blank">M.Tech EE</a></li>
+            <li><a href="https://cms.ptuniv.edu.in/file_contents/syllabus/10_MT_CE_SE_2021.pdf" target="_blank">M.Tech SS</a></li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Contact Information</h2>
+        <p style="font-size:130%;">
+            Department of Civil Engineering <br>
+            Puducherry Technological University <br>
+            Email: <a href="mailto:ce@ptuniv.edu.in">ce@ptuniv.edu.in</a><br>
+            Phone: +91 96648 51422
+        </p>
+    </div>
+
+    <footer>
+        <div class="contact-info">
+            <p>Puducherry Technological University</p>
+            <p>Address: ECR, Pillaichavady, Puducherry - 605014</p>
+            <p>Email: <a href="mailto:info@ptu.edu.in">info@ptu.edu.in</a></p>
+        </div>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <div class="social-media">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+
+
+</body>
+</html>
+

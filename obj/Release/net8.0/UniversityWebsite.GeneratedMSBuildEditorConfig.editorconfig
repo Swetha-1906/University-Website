@@ -1,0 +1,105 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = UniversityWebsite
+build_property.RootNamespace = UniversityWebsite
+build_property.ProjectDir = D:\C#\UniversityWebsite\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\C#\UniversityWebsite
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/C\#/UniversityWebsite/Pages/About.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/AdmissionEnquiry.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaXNzaW9uRW5xdWlyeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/Admissions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaXNzaW9ucy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/ce.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcY2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/che.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcY2hlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/CourseReg.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlUmVnLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/cse.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcY3NlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/Dept.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVwdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/ece.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcZWNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/eee.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcZWVlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/eie.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcZWllLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/FeePortal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRmVlUG9ydGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcaW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/it.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/me.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcbWUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/UniversityWebsite/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-8d54iwe6b5

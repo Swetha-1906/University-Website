@@ -1,0 +1,332 @@
+﻿@page
+@model UniversityWebsite.Pages.CourseRegistrationModel
+@{
+    Layout = null;
+}
+
+<html>
+<head>
+    <title>Course Registration - Puducherry Technological University</title>
+    <link rel="icon" type="image/png" href="images/ptuicon.png">
+
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        body {
+            background-image: url('images/background.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+            background-position: center;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: flex-end;
+            background-color: #4DB6AC;
+            padding: 10px;
+        }
+
+            .navbar a {
+                color: black;
+                text-decoration: none;
+                margin: 0 15px;
+                font-size: 18px;
+            }
+
+                .navbar a:hover {
+                    text-decoration: underline;
+                }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        h1 {
+            color: #4DB6AC;
+            font-size: 30px;
+            text-align: center;
+        }
+
+        .header img {
+            width: 100px;
+            height: 125px;
+            margin-right: 20px;
+        }
+
+        .header h1 {
+            color: #4DB6AC;
+            font-size: 45px;
+            margin: 0;
+        }
+
+        p {
+            font-size: 160%;
+            margin-top: -20px;
+        }
+
+        h2, h3 {
+            color: #4DB6AC;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        form {
+            text-align: center;
+            margin: 20px auto;
+            max-width: 900px;
+            background: #e0f7f5;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        label {
+            font-size: 16px;
+            margin-right: 10px;
+            color: black;
+        }
+
+        input[type="text"], select {
+            padding: 8px;
+            margin: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            width: 250px;
+            font-size: 15px;
+        }
+
+        button {
+            background-color: #4DB6AC;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+            button:hover {
+                background-color: #3b9a92;
+            }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #4DB6AC;
+            color: black;
+            font-size: 16px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        footer {
+            background-color: #4DB6AC;
+            padding: 5px 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 120px;
+        }
+
+        .contact-info {
+            font-size: 12px;
+            line-height: 1.3;
+            color: black;
+            text-align: left;
+        }
+
+            .contact-info p {
+                margin: 0;
+                padding: 0;
+            }
+
+        .social-media {
+            display: flex;
+            gap: 10px;
+        }
+
+            .social-media a {
+                width: 30px;
+                height: 30px;
+                background-color: #333;
+                color: white;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-decoration: none;
+                font-size: 15px;
+            }
+
+                .social-media a:hover {
+                    background-color: #F2C94C;
+                }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <a asp-page="/Index">Home</a>
+        <a asp-page="/About">About</a>
+        <a asp-page="/Dept">Departments</a>
+        <a asp-page="/Admissions">Admissions</a>
+        <a asp-page="/Contact">Contact</a>
+    </div>
+
+    <div class="header">
+        <img src="images/ptuicon.png" alt="PTU Logo">
+        <h1><b>P</b>uducherry <b>T</b>echnological <b>U</b>niversity</h1>
+    </div>
+
+    <main>
+        <h1>Course Registration</h1>
+
+        <form method="post">
+            <label><b>Registration Number:</b></label>
+            <input type="text" asp-for="RegNo" required />
+            <button type="submit" asp-page-handler="Fetch"><b>Fetch Details</b></button>
+        </form>
+
+        @if (Model.Student != null)
+        {
+            <h1>Student Details</h1>
+            <form method="post">
+                <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px; justify-content: center;">
+                    <img src="@Model.Student.PhotoPath" alt="Student Photo" style="width:120px; height:150px; border-radius:10px;" />
+                    <div style="text-align: left; margin-top: 40px;">
+                        <p style="font-size: 130%; color: black;"><b>Name:</b> @Model.Student.Name</p>
+                        <p style="font-size: 130%; color: black;"><b>Course & Dept:</b> @Model.Student.CourseName</p>
+                        <p style="font-size: 130%; color: black;"><b>Semester:</b> @Model.Student.Semester</p>
+                    </div>
+                </div>
+            </form>
+            
+
+            @if (Model.Subjects != null && Model.Subjects.Count > 0)
+            {
+                <h1>Course List</h1>
+                <form method="post" asp-page-handler="Submit">
+                    <input type="hidden" asp-for="Student.StudentId" />
+                    <input type="hidden" asp-for="Student.Semester" />
+                    <input type="hidden" asp-for="Student.CourseId" />
+                    <input type="hidden" asp-for="Student.DepartmentId" />
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Subject Name</th>
+                                <th>Code</th>
+                                <th>Credit</th>
+                                <th>TH/LAB</th>
+                                <th>Type</th>
+                                <th>Select Staff</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var subject in Model.Subjects)
+                            {
+                                <tr>
+                                    <td>@subject.SubjectName</td>
+                                    <td>@subject.SubjectCode</td>
+                                    <td>@subject.Credit</td>
+                                    <td>@subject.THLab</td>
+                                    <td>@subject.Type</td>
+                                    <td>
+                                        <select name="StaffSelections[@subject.SubjectId]" required>
+                                            <option value="">--Select Staff--</option>
+                                            @if (subject.AvailableStaff != null)
+                                            {
+                                                @foreach (var staff in subject.AvailableStaff)
+                                                {
+                                                    <option value="@staff.StaffId">@staff.Name</option>
+                                                }
+                                            }
+                                        </select>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                    <button type="submit"><b>Submit Registration</b></button>
+                </form>
+            }
+            else
+            {
+                <p>No subjects available for this student.</p>
+            }
+        }
+
+        
+
+        @if (!string.IsNullOrEmpty(Model.Message))
+        {
+            <script type="text/javascript">
+                window.onload = function () {
+                    alert('@Model.Message');
+                    window.location.href = '/Index';
+                };
+            </script>
+        }
+
+        @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+        {
+            <script type="text/javascript">
+                window.onload = function () {
+                    alert('@Model.ErrorMessage');
+                };
+            </script>
+        }
+    </main>
+
+
+
+    <footer>
+        <div class="contact-info">
+            <p>Puducherry Technological University</p>
+            <p>Address: ECR, Pillaichavady, Puducherry - 605014</p>
+            <p>Email: <a href="mailto:info@ptu.edu.in">info@ptu.edu.in</a></p>
+        </div>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <div class="social-media">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>

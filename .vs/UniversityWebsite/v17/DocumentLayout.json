@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\UniversityWebsite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\feeportal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\feeportal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\dept.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\dept.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\admissions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\admissions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\feeportal.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\feeportal.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\contact.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\contact.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\coursereg.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\coursereg.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\cse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\cse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\admissions.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\admissions.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\coursereg.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\coursereg.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\admissionenquiry.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\admissionenquiry.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\admissionenquiry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\admissionenquiry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\about.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\about.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|d:\\c#\\universitywebsite\\pages\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D1E9DCD-602B-446D-A0F8-F301BB2EB2FE}|UniversityWebsite.csproj|solutionrelative:pages\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 306,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FeePortal.cshtml",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\FeePortal.cshtml",
+              "RelativeDocumentMoniker": "Pages\\FeePortal.cshtml",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\FeePortal.cshtml",
+              "RelativeToolTip": "Pages\\FeePortal.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T17:29:30.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dept.cshtml",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\Dept.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Dept.cshtml",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\Dept.cshtml",
+              "RelativeToolTip": "Pages\\Dept.cshtml",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAAANgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T23:52:58.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Admissions.cshtml",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\Admissions.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Admissions.cshtml",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\Admissions.cshtml",
+              "RelativeToolTip": "Pages\\Admissions.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwBgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T23:47:18.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FeePortal.cshtml.cs",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\FeePortal.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\FeePortal.cshtml.cs",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\FeePortal.cshtml.cs",
+              "RelativeToolTip": "Pages\\FeePortal.cshtml.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAMYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:13:50.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\index.cshtml",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\index.cshtml",
+              "RelativeToolTip": "Pages\\index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T18:13:20.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "index.cshtml.cs",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\index.cshtml.cs",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\index.cshtml.cs",
+              "RelativeToolTip": "Pages\\index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:33:54.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Contact.cshtml",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\Contact.cshtml",
+              "RelativeToolTip": "Pages\\Contact.cshtml",
+              "ViewState": "AgIAALQAAAAAAAAAAAAYwNAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T23:47:54.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Contact.cshtml.cs",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\Contact.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Contact.cshtml.cs",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\Contact.cshtml.cs",
+              "RelativeToolTip": "Pages\\Contact.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:48:23.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseReg.cshtml.cs",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\CourseReg.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CourseReg.cshtml.cs",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\CourseReg.cshtml.cs",
+              "RelativeToolTip": "Pages\\CourseReg.cshtml.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAcwMkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:49:01.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "cse.cshtml",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\cse.cshtml",
+              "RelativeDocumentMoniker": "Pages\\cse.cshtml",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\cse.cshtml",
+              "RelativeToolTip": "Pages\\cse.cshtml",
+              "ViewState": "AgIAAC4BAAAAAAAAAAAkwFQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T23:49:37.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Admissions.cshtml.cs",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\Admissions.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Admissions.cshtml.cs",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\Admissions.cshtml.cs",
+              "RelativeToolTip": "Pages\\Admissions.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:47:38.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CourseReg.cshtml",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\CourseReg.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CourseReg.cshtml",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\CourseReg.cshtml",
+              "RelativeToolTip": "Pages\\CourseReg.cshtml",
+              "ViewState": "AgIAADABAAAAAAAAAAAYwEwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T18:13:54.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdmissionEnquiry.cshtml.cs",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\AdmissionEnquiry.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\AdmissionEnquiry.cshtml.cs",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\AdmissionEnquiry.cshtml.cs",
+              "RelativeToolTip": "Pages\\AdmissionEnquiry.cshtml.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAcwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:46:43.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdmissionEnquiry.cshtml",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\AdmissionEnquiry.cshtml",
+              "RelativeDocumentMoniker": "Pages\\AdmissionEnquiry.cshtml",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\AdmissionEnquiry.cshtml",
+              "RelativeToolTip": "Pages\\AdmissionEnquiry.cshtml",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAYwPwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T23:46:05.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "About.cshtml.cs",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\About.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\About.cshtml.cs",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\About.cshtml.cs",
+              "RelativeToolTip": "Pages\\About.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:44:11.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\C#\\UniversityWebsite\\Pages\\About.cshtml",
+              "RelativeDocumentMoniker": "Pages\\About.cshtml",
+              "ToolTip": "D:\\C#\\UniversityWebsite\\Pages\\About.cshtml",
+              "RelativeToolTip": "Pages\\About.cshtml",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAYwN0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T18:13:26.262Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

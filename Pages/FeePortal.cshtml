@@ -1,0 +1,389 @@
+﻿@page
+@model UniversityWebsite.Pages.FeePortalModel
+@{
+	Layout = null;
+}
+
+<html>
+<head>
+    <title>Admission Enquiry - Puducherry Technological University</title>
+    <link rel="icon" type="image/png" href="images/ptuicon.png">
+
+    <style>
+
+        html, body {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            flex-direction: column; 
+        }
+
+        main {
+            flex: 1;
+        }
+
+        body {
+            background-image: url('images/background.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: flex-end;
+            background-color: #4DB6AC;
+            padding: 10px;
+        }
+
+            .navbar a {
+                color: black;
+                text-decoration: none;
+                margin: 0 15px;
+                font-size: 18px;
+            }
+
+                .navbar a:hover {
+                    text-decoration: underline;
+                }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        h1 {
+            color: #4DB6AC;
+            font-size: 30px;
+            text-align: center;
+        }
+
+        .header img {
+            width: 100px;
+            height: 125px;
+            margin-right: 20px;
+        }
+
+        .header h1 {
+            color: #4DB6AC;
+            font-size: 45px;
+            margin: 0;
+        }
+
+        p {
+            font-size: 160%;
+            margin-top: -20px;
+        }
+
+        .form-container {
+            width: 60%;
+            margin: 30px auto;
+            background-color: #e0f7f5;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+            .form-container h2 {
+                color: #4DB6AC;
+                margin-bottom: 20px;
+                text-align: center;
+            }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-size: 16px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 50%;
+            margin: 0;
+            display: block;
+            padding: 10px;
+            font-size: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        textarea {
+            resize: none;
+            height: 100px;
+        }
+
+        .submit-btn {
+            background-color: #4DB6AC;
+            color: black;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+            .submit-btn:hover {
+                background-color: #3b9a92;
+            }
+
+        .form-inline {
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            gap: 10px; 
+        }
+
+            .form-inline label {
+                font-size: 16px;
+                font-weight: bold;
+            }
+
+            .form-inline input {
+                padding: 10px;
+                font-size: 15px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+
+            .form-inline .submit-btn {
+                margin: 0;
+            }
+
+        .fee-details {
+            width: 80%;
+            margin: 20px auto;
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: inset 0 0 6px rgba(0,0,0,0.1);
+            text-align: left; 
+        }
+
+            .fee-details h2 {
+                color: #4DB6AC;
+                text-align: left;
+                margin-bottom: 15px;
+            }
+
+        .student-info {
+            width: 100%;
+            margin: 0 auto 15px;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+            .student-info p {
+                display: flex;
+                justify-content: flex-start; 
+                margin: 6px 0;
+            }
+
+            .student-info .label {
+                font-weight: bold;
+                margin-right: 12px; 
+            }
+
+        .qr-code {
+            width: 250px;
+            height: 250px;
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #e0f7f5;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background-color: #4DB6AC;
+            padding: 5px 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 120px;
+        }
+
+        .contact-info {
+            font-size: 12px;
+            line-height: 1.3;
+            color: black;
+            text-align: left;
+        }
+
+            .contact-info p {
+                margin: 0;
+                padding: 0;
+            }
+
+        .social-media {
+            display: flex;
+            gap: 10px;
+        }
+
+            .social-media a {
+                width: 30px;
+                height: 30px;
+                background-color: #333;
+                color: white;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-decoration: none;
+                font-size: 15px;
+            }
+
+                .social-media a:hover {
+                    background-color: #F2C94C;
+                }
+
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <a asp-page="/Index">Home</a>
+        <a asp-page="/About">About</a>
+        <a asp-page="/Dept">Departments</a>
+        <a asp-page="/Admissions">Admissions</a>
+        <a asp-page="/Contact">Contact</a>
+    </div>
+
+    <div class="header">
+        <img src="images/ptuicon.png" alt="PTU Logo">
+        <h1><b>P</b>uducherry <b>T</b>echnological <b>U</b>niversity</h1>
+    </div>
+
+    <main>
+        <h1>Fee Portal</h1>
+        <div class="form-container" style="width:50%">
+
+
+            @if (!Model.ShowFeeDetails)
+            {
+                <form method="post" class="form-inline">
+                    <label for="RegistrationNumber">Reg No:</label>
+                    <input type="text" asp-for="RegistrationNumber" id="RegistrationNumber" required />
+                    <button type="submit" class="submit-btn">Check Fee</button>
+
+                </form>
+
+                @if (!string.IsNullOrEmpty(Model.Message))
+                {
+                    <script>
+                            window.onload = function() {
+                            var msg = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.Message));
+                            alert(msg);
+                        };
+                    </script>
+                }
+            }
+            @if (Model.ShowFeeDetails)
+            {
+                <div class="fee-details">
+                    <h2>Student Details</h2>
+                    <div class="student-info">
+                        <img src="@Url.Content("~/" + Model.PhotoPath)"
+                             alt="Student Photo"
+                             style="width:120px; height:150px; border-radius:10px; margin-bottom:15px;" />
+                        <p><span class="label">Name:</span> @Model.Name</p>
+                        <p><span class="label">Course & Dept:</span> @Model.Course</p>
+                        <p><span class="label">Semester:</span> @Model.Semester</p>
+                    </div>
+
+
+
+                    <h2>Fee Details</h2>
+                    <div class="student-info">
+                        <p><span class="label">Tuition Fee:</span> @Model.TuitionFee</p>
+                        <p><span class="label">Lab Fee:</span> @Model.LabFee</p>
+                        <p><span class="label">Library Fee:</span> @Model.LibraryFee</p>
+                        <p><span class="label">Hostel Fee:</span> @Model.HostelFee</p>
+                        <p><span class="label">Other Charges:</span> @Model.OtherCharges</p>
+                        <p><span class="label">Total Fee:</span> @Model.TotalFee</p>
+
+                    </div>
+
+                    @if (Model.ShowPayButton)
+                    {
+                        <h2>Payment</h2>
+                        <form method="post" asp-page-handler="Pay" enctype="multipart/form-data">
+                            <input type="hidden" name="RegistrationNumber" value="@Model.RegistrationNumber" />
+
+                            <div style="text-align:left;">
+                                <p style="margin-top:10px;margin-left:10px;font-size:20px;">Scan the QR Code to Pay</p>
+                                <div class="qr-code">
+                                    <img src="images/qr.jpg" alt="QR Code" style="width:225px; height:225px;" />
+                                </div>
+                            </div>
+
+                            <div style="margin-top:20px;">
+                                <label style="font-size:18px;" for="TransactionId">Transaction ID (UTR)</label>
+                                <input type="text" id="TransactionId" name="TransactionId" required />
+                            </div>
+                            
+
+                            <div style="margin-top:20px;">
+                                <label style="font-size:18px;" for="PaymentScreenshot">Upload Payment Screenshot</label>
+                                <input type="file" id="PaymentScreenshot" name="PaymentScreenshot" accept="image/*" required />
+
+                            </div>
+
+                            <br />
+                            <button style="margin-top:20px; margin-left:170px;" type="submit" class="submit-btn">Submit Payment</button>
+                        </form>
+                    }
+                    else if (!string.IsNullOrEmpty(Model.Message))
+                    {
+                        <p style="color:green; margin-top: 20px; font-weight:bold; font-size: 20px; text-align: center;">@Model.Message</p>
+                    }
+
+
+                    @if (!string.IsNullOrEmpty(Model.Message))
+                    {
+                        <script type="text/javascript">
+                            window.onload = function() {
+                                var msg = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.Message));
+                                alert(msg);
+                                window.location.href = '@Url.Page("/Index")';
+                            };
+                        </script>
+                    }
+
+
+                </div>
+            }
+        </div>
+
+    </main>
+    
+    <footer>
+        <div class="contact-info">
+            <p>Puducherry Technological University</p>
+            <p>Address: ECR, Pillaichavady, Puducherry - 605014</p>
+            <p>Email: <a href="mailto:info@ptu.edu.in">info@ptu.edu.in</a></p>
+        </div>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <div class="social-media">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+</body>
+</html>
